@@ -1,0 +1,1 @@
+[GitHub Docs](https://docs.github.com/ja/free-pro-team@latest/github/writing-on-github/autolinked-references-and-urls)
