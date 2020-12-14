@@ -7,6 +7,7 @@ C#
 Java
 <br>
 ## バージョン管理ツールについて
+[Git]https://github.com/fujii887/githubTest/wiki/Git
 
 
 
