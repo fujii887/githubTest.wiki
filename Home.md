@@ -1,12 +1,8 @@
-# いくつかの基本的な Git コマンド:
-```
-git status 
-git add
-git commit
-git push
-git pull
-```
+# プログラムノウハウ集
+## プログラム言語 
+VB.net
+Java
+C#
 
-[git 知識](https://docs.github.com/ja/free-pro-team@latest/github/writing-on-github/autolinked-references-and-urls)
 
 
