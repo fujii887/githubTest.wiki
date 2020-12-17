@@ -14,7 +14,7 @@ Dim a As Integer
 
 ```VB
 
-Dim count As integer
+Dim count As Integer
 For count = 0 To 5
  '繰り返し処理
 Next count
