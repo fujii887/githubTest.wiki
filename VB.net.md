@@ -10,8 +10,15 @@ Dim a As Integer
 
 ```
 
-・条件文
-
 ・繰り返し文
+
+```VB
+
+Dim count As integer
+For count = 0 To 5
+ '繰り返し処理
+Next count
+
+```
 
 ・
