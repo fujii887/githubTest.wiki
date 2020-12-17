@@ -4,7 +4,7 @@
 ・変数宣言
   ローカル変数
 
-```ruby
+```VB
 Dim a As Integer
 ```
 
