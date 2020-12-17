@@ -5,7 +5,7 @@
   ローカル変数
 
 ```ASP.NET
-Dim 変数名 As データ型
+Dim a As Integer
 ```
 
 ・条件文
