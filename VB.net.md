@@ -25,3 +25,11 @@ Next count
 ```
 
 ・while
+
+#リファレンス
+[総武ソフトウェア推進所](https://smdn.jp/programming/netfx/)
+<br>
+・各単元について深く掘り下げて解説してくれます。
+<br>
+[dobon.net](https://dobon.net/vb/dotnet/index.html)
+<br>
