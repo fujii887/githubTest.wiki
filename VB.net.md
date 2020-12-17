@@ -4,7 +4,7 @@
 ・変数宣言
   ローカル変数
 
-```ASP.NET
+```ruby
 Dim a As Integer
 ```
 
