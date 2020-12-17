@@ -24,4 +24,4 @@ Next count
 
 ```
 
-・
+・while
