@@ -11,6 +11,8 @@ Dim a As Integer
 ```
 
 ・繰り返し文
+<br>
+・for文
 
 ```VB
 
