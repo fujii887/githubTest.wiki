@@ -5,7 +5,9 @@
   ローカル変数
 
 ```VB
+
 Dim a As Integer
+
 ```
 
 ・条件文
