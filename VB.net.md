@@ -26,6 +26,22 @@ Next count
 
 ・while
 
+```VB
+
+Module Module1
+    Sub Main()
+        Dim i As Integer = 0 '変数
+
+        While i < 3
+            Console.WriteLine(i) '0 1 2が出力される
+            i = i + 1
+        End While
+
+    End Sub
+End Module
+
+```
+
 ## リファレンス
 [総武ソフトウェア推進所](https://smdn.jp/programming/netfx/)
 <br>
