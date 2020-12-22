@@ -20,4 +20,6 @@ Slack
 Teams
 <br>
 Zoom
+<br>
+Intellij IDEA Community Edition
 
