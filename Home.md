@@ -22,4 +22,6 @@ Teams
 Zoom
 <br>
 Intellij IDEA Community Edition
+<br>
+Visual Studio Code
 
